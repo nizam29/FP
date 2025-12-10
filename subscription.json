@@ -1,0 +1,8 @@
+{
+    "endpoint": "https:\/\/wns2-pn1p.notify.windows.com\/w\/?token=BQYAAABzjMm5gzD6HtN4xAyf4CVENMI6L3%2fZKfmydIHWMR3I5dOm%2fsosshrssHJ130LgPurzIsJbIcWKfNlQopMqPcj%2bu6aUuAgo4EOeJ8%2fDUXDBJik7QE4uOPthVY%2fYa6ro3dKgta6SV%2fA%2fnrB%2bcLAKxRK2CL55F%2femaxhmoGb2oKd0N3oTYssu1qIstqKAz2xp3UvdzR19YBtvyG3OvSR7f8zKgdMzEZBsP9K5EKC9A%2fOZwgchw8VlAXNmlqnVWK7cO5s%2bwgdXwx2C3Uj9TQODU0wWKZGEvNLIShCRorYgV2NHQAQ2FxLnuJdaVG7zU8Xrigs%3d",
+    "expirationTime": null,
+    "keys": {
+        "p256dh": "BOTfOZVGa4kP2WcQicMDyH_VjVDaX1wjqYJvdBo9IIvIIShAgmUpp9zuh5RMC4PJkQjPRdHKDJZjn5UyfPx08-o",
+        "auth": "Oss4NS5TXTQvJcW5PHlHxg"
+    }
+}
